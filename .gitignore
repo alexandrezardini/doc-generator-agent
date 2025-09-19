@@ -1,0 +1,55 @@
+### PROMPTS ###
+.claude/agents/architectural-analyzer.md
+.claude/agents/component-deep-analyzer.md
+.claude/agents/dependency-auditor.md
+.claude/agents/task-orchestrator.md
+.claude/commands/run-project-state-full-report.md
+
+spring-petclinic/HELP.md
+spring-petclinic/pom.xml.bak
+spring-petclinic/target/
+!spring-petclinic/.mvn/wrapper/maven-wrapper.jar
+!spring-petclinic/**/src/main/**/target/
+!spring-petclinic/**/src/test/**/target/
+spring-petclinic/.gradle
+spring-petclinicbuild/
+!spring-petclinic/gradle/wrapper/gradle-wrapper.jar
+!spring-petclinic/**/src/main/**/build/
+!spring-petclinic/**/src/test/**/build/
+
+### STS ###
+spring-petclinic/.attach_pid*
+spring-petclinic/.apt_generated
+spring-petclinic.classpath
+spring-petclinic.factorypath
+spring-petclinic.project
+spring-petclinic/.settings
+spring-petclinic/.springBeans
+spring-petclinic/.sts4-cache
+spring-petclinic/bin/
+!spring-petclinic/**/src/main/**/bin/
+!spring-petclinic/**/src/test/**/bin/
+
+### IntelliJ IDEA ###
+spring-petclinic/.idea
+spring-petclinic/*.iws
+spring-petclinic/*.iml
+spring-petclinic/*.ipr
+spring-petclinic/out/
+!spring-petclinic/**/src/main/**/out/
+!spring-petclinic/**/src/test/**/out/
+
+### NetBeans ###
+spring-petclinic/nbproject/private/
+spring-petclinic/nbbuild/
+spring-petclinic/dist/
+spring-petclinic/nbdist/
+spring-petclinic/.nb-gradle/
+
+### SDK Man ###
+spring-petclinic/.sdkmanrc
+
+### CSS ###
+spring-petclinic/_site/
+spring-petclinic/*.css
+!spring-petclinic/petclinic.css
